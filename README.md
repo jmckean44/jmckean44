@@ -8,11 +8,11 @@ Most of my work is client code, so the repos are private. **Source is available 
 
 ## Selected projects
 
-**Blackbox Vacancies:** a custom WordPress plugin for a Hamilton property manager. The leasing team lists units, uploads photos and tracks every inquiry themselves, and exact addresses stay hidden from the public site.
-`PHP` `WordPress` `JavaScript` · *private, code on request*
+**[Blackbox Vacancies](https://github.com/jmckean44/blackbox-vacancies-showcase):** a custom WordPress plugin for a Hamilton property manager. The leasing team lists units, uploads photos and tracks every inquiry themselves, and exact addresses stay hidden from the public site.
+`PHP` `WordPress` `JavaScript` · *write-up and screenshots; code on request*
 
-**Shiu Pong Group:** a redesign for a Toronto developer and property manager, with a property search across 100 buildings built on the Google Maps and Street View APIs.
-`Astro` `JavaScript` `Google Maps API` `PHP` · *private, code on request*
+**[Shiu Pong Group](https://github.com/jmckean44/shiupong-showcase):** a redesign for a Toronto developer and property manager, with a property search across 100 buildings built on the Google Maps and Street View APIs.
+`Astro` `JavaScript` `Google Maps API` `PHP` · *write-up and screenshots; code on request*
 
 **Ponte Plumbing Supplies:** customers search 83 brands, see what's on the shelf and send an order or quote request that's tracked from the first search.
 `HTML` `JavaScript` · *private, code on request*
