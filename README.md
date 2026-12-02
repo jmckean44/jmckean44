@@ -14,11 +14,11 @@ Most of my work is client code, so the repos are private. **Source is available 
 **[Shiu Pong Group](https://github.com/jmckean44/shiupong-showcase):** a redesign for a Toronto developer and property manager, with a property search across 100 buildings built on the Google Maps and Street View APIs.
 `Astro` `JavaScript` `Google Maps API` `PHP` · *write-up and screenshots; code on request*
 
-**Ponte Plumbing Supplies:** customers search 83 brands, see what's on the shelf and send an order or quote request that's tracked from the first search.
-`HTML` `JavaScript` · *private, code on request*
+**[Ponte Plumbing Supplies](https://github.com/jmckean44/ponte-plumbing-showcase):** customers search 83 brands, see what's on the shelf and send an order or quote request that's tracked from the first search.
+`HTML` `JavaScript` `Netlify` · *write-up and screenshots; code on request*
 
-**Lakeshore Garage:** a broken WordPress site replaced with a fast, mobile-first site: call and text buttons, a drop-off request form with confirmation email, and a monthly report on visits and leads.
-`HTML` `JavaScript` `Netlify` · *private, code on request*
+**[Lakeshore Garage](https://github.com/jmckean44/lakeshore-garage-showcase):** a broken WordPress site replaced with a fast, mobile-first site: call and text buttons, a drop-off request form with confirmation email, and a monthly report on visits and leads.
+`HTML` `JavaScript` `Netlify` · *write-up and screenshots; code on request*
 
 **All Might Construction:** a site that was down with directories pointing at a broken page, rebuilt on a new domain in under a week, with DNS set up for reliable email delivery.
 `Astro` `Netlify` · *private, code on request*
